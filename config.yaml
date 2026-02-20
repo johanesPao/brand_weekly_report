@@ -1,0 +1,21 @@
+openrouter:
+  api_key: "${OPENROUTER_API_KEY}"
+  model: "anthropic/claude-3-haiku"
+  temperature: 0.7
+  max_tokens: 2000
+
+email:
+  smtp_host: "smtp.gmail.com"
+  smtp_port: 587
+  username: "${GMAIL_USERNAME}"
+  password: "${GMAIL_APP_PASSWORD}"
+  from: "sender@example.com"
+  to:
+    - "team@example.com"
+  cc: []
+  subject_template: "Weekly Report - Week {week_number}, {year}"
+
+reports:
+  current_week_path: "/path/to/current_week_report.xlsx"
+  ytd_reports_path: "/path/to/ytd_reports/"
+  output_path: "/path/to/output/"
